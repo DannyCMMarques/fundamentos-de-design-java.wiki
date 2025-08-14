@@ -1,5 +1,4 @@
 
-# 📊 Observabilidade e Monitoramento no Spring Boot
 
 ## 1️⃣ Conceito Geral
 **Observabilidade** e **monitoramento** são áreas complementares, mas não idênticas:
